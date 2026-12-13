@@ -1,0 +1,86 @@
+resposta;categoria;nivel;pista1;pista2;pista3;pista4;pista5
+Girafa;Animal;fácil;Tenho mais de cinco metros de altura.;Vivo em savanas quentes e abertas.;Durmo pouquíssimo, às vezes em pé.;Minha língua é escura e bem comprida.;Meu pescoço é o mais famoso do mundo animal.
+Pinguim;Animal;fácil;Sou uma ave, mas não faço o que a maioria das aves faz.;Gosto muito de frio.;Nado muito bem e como peixes.;Ando em pé, balançando de um lado para o outro.;Pareço estar sempre vestido de smoking.
+Camaleão;Animal;médio;Sou um réptil pequeno.;Vivo em árvores e arbustos.;Cada um dos meus olhos se mexe para um lado.;Pego insetos com uma língua muito rápida.;Sou famoso por mudar de cor.
+Polvo;Animal;médio;Vivo no mar.;Não tenho ossos.;Tenho três corações e sangue azul.;Solto tinta quando me assusto.;Tenho oito braços.
+Morcego;Animal;médio;Saio quase sempre à noite.;Sou um mamífero.;Me oriento pelo eco dos sons.;Durmo de cabeça para baixo.;Sou o único mamífero que voa de verdade.
+Tartaruga;Animal;fácil;Posso viver mais de cem anos.;Existo em terra e no mar.;Não tenho dentes, mas tenho bico.;Sou conhecida por ser lenta.;Carrego minha casa nas costas.
+Bicho-preguiça;Animal;médio;Vivo no alto das árvores da América do Sul.;Passo boa parte do dia dormindo.;Desço da árvore mais ou menos uma vez por semana.;Algas podem crescer no meu pelo.;Meu nome já diz que não gosto de pressa.
+Abelha;Animal;fácil;Sou pequena e trabalho em equipe.;Moro numa casa cheia de parentes e com uma rainha.;Danço para avisar onde há comida.;Ajudo as flores a virarem frutos.;Faço um doce dourado.
+Tamanduá-bandeira;Animal;difícil;Vivo no Cerrado e em outras regiões do Brasil.;Não tenho dentes.;Tenho garras enormes e ando apoiado nos punhos.;Minha língua chega a sessenta centímetros.;Meu prato preferido são formigas e cupins.
+Golfinho;Animal;fácil;Vivo no mar, mas respiro ar.;Sou muito inteligente e brincalhão.;Me comunico com assobios e cliques.;Durmo com metade do cérebro acordada.;Gosto de saltar ao lado dos barcos.
+Arara-azul;Animal;difícil;Sou brasileira e colorida.;Vivo no Pantanal e no Cerrado.;Meu bico quebra cocos duríssimos.;Fico com o mesmo par a vida toda.;Minhas penas têm a cor do céu.
+Canguru;Animal;fácil;Moro em outro continente, bem longe daqui.;Sou mamífero.;Uso a cauda como apoio.;Me locomovo pulando.;Carrego meu filhote numa bolsa na barriga.
+Guarda-chuva;Objeto;fácil;Passo muito tempo fechado e esquecido.;Tenho uma haste e várias varetas.;Já fui virado do avesso pelo vento.;Me levam quando o céu fica cinza.;Protejo você quando cai água do céu.
+Relógio;Objeto;fácil;Tenho rosto, mas não tenho boca.;Tenho ponteiros, mas não aponto para ninguém.;Posso ficar na parede ou no pulso.;Faço tique-taque.;Digo as horas.
+Espelho;Objeto;fácil;Sou liso e frio.;Fico muito no banheiro.;Dizem que me quebrar dá sete anos de azar.;Mostro tudo ao contrário.;Você se vê em mim.
+Bússola;Objeto;médio;Sou pequena e caibo no bolso.;Não preciso de pilha nem de internet.;Fui muito útil para navegadores antigos.;Tenho uma agulha que nunca fica quieta.;Aponto sempre para o norte.
+Geladeira;Objeto;fácil;Vivo na cozinha.;Fico ligada o dia inteiro.;Tenho uma luz que acende quando me abrem.;Muita gente prende ímãs e bilhetes em mim.;Mantenho a comida gelada.
+Vela;Objeto;médio;Posso ser de muitas cores e cheiros.;Sou muito usada em aniversários.;Quanto mais trabalho, menor fico.;Tenho um pavio.;Ilumino quando falta luz.
+Escova de dentes;Objeto;fácil;Sou usada todos os dias, de manhã e à noite.;Tenho cabo e cerdas.;Dentistas recomendam me trocar a cada três meses.;Trabalho junto com uma pasta.;Deixo o seu sorriso limpo.
+Ampulheta;Objeto;difícil;Sou bem antiga.;Sou feita de vidro.;Tenho duas partes iguais ligadas por um furinho.;Me viram de cabeça para baixo para eu começar.;Conto o tempo com areia.
+Paraquedas;Objeto;difícil;Passo muito tempo dobrado numa mochila.;Sou feito de tecido leve e resistente.;Meu melhor momento é bem longe do chão.;Sou o melhor amigo de quem salta de avião.;Sem mim, a queda seria rápida demais.
+Chaleira;Objeto;médio;Moro na cozinha.;Sou de metal ou de vidro.;Tenho um bico e uma alça.;Algumas de nós apitam quando estão prontas.;Esquento água para o café ou o chá.
+Controle remoto;Objeto;fácil;Vivo sumindo no sofá.;Tenho muitos botões.;Funciono com pilhas.;As pessoas brigam por mim na sala.;Mudo os canais da TV sem ninguém levantar.
+Bumerangue;Objeto;difícil;Sou de madeira ou de plástico.;Tenho um formato curvo.;Sou ligado aos povos originários da Austrália.;Me jogam para longe.;Se for bem lançado, volto para quem me jogou.
+Torre Eiffel;Lugar do mundo;fácil;Sou feita de ferro.;Fui construída para uma grande exposição.;Muita gente queria me derrubar quando nasci.;Fico perto de um rio famoso.;Sou o símbolo de Paris.
+Pirâmides do Egito;Lugar do mundo;fácil;Tenho mais de quatro mil anos.;Fico no meio do deserto.;Fui túmulo de reis.;Tenho uma esfinge como vizinha.;Tenho quatro faces triangulares.
+Muralha da China;Lugar do mundo;médio;Sou muito, muito comprida.;Levei séculos para ficar pronta.;Fui feita para proteger contra invasões.;Atravesso montanhas e desertos.;Fico na Ásia e sou o maior muro do mundo.
+Estátua da Liberdade;Lugar do mundo;fácil;Sou verde, mas nem sempre fui.;Fui um presente da França.;Seguro um livro numa das mãos.;Recebo quem chega de navio a Nova York.;Ergo uma tocha.
+Coliseu;Lugar do mundo;médio;Tenho quase dois mil anos.;Tenho forma oval.;Já recebi milhares de pessoas para assistir a lutas.;Parte de mim caiu com terremotos.;Fico em Roma.
+Monte Everest;Lugar do mundo;médio;Sou muito frio.;Fico entre dois países da Ásia.;Muita gente arrisca a vida para me visitar.;Os sherpas me conhecem bem.;Sou o ponto mais alto da Terra.
+Antártida;Lugar do mundo;médio;Quase ninguém mora em mim.;Sou um continente.;Guardo a maior parte da água doce do planeta.;Pinguins são meus moradores famosos.;Sou o lugar mais frio do mundo.
+Machu Picchu;Lugar do mundo;difícil;Fico no alto das montanhas.;Fui construída há mais de quinhentos anos.;Fiquei escondida do mundo por muito tempo.;Sou uma cidade de pedra dos incas.;Fico no Peru.
+Deserto do Saara;Lugar do mundo;médio;Sou enorme.;De dia sou muito quente e à noite posso ser fria.;Já fui verde, há milhares de anos.;Camelos atravessam meus caminhos.;Fico no norte da África e sou o maior do meu tipo.
+Veneza;Lugar do mundo;difícil;Fico na Itália.;Estou afundando aos pouquinhos.;Tenho um carnaval de máscaras famoso.;Minhas ruas são de água.;Aqui as pessoas andam de gôndola.
+Grand Canyon;Lugar do mundo;difícil;Sou muito grande e muito antigo.;Fico nos Estados Unidos.;Fui esculpido por um rio durante milhões de anos.;Tenho paredes avermelhadas.;Sou um cânion gigante no Arizona.
+Japão;Lugar do mundo;médio;Sou um país formado por ilhas.;Tenho muitos terremotos.;Meus trens são famosos pela pontualidade.;Aqui se come com hashis.;Sou conhecido como a terra do sol nascente.
+Cristo Redentor;Lugar do Brasil;fácil;Sou muito visitado.;Fico no alto de um morro.;Já fui atingido por raios várias vezes.;Fui eleito uma das sete maravilhas do mundo moderno.;Abro os braços sobre o Rio de Janeiro.
+Rio Amazonas;Lugar do Brasil;médio;Sou muito comprido.;Passo por mais de um país.;Perto do meu fim existe uma ilha enorme.;Começo a ter este nome quando dois rios se encontram.;Sou o maior rio do mundo em volume de água.
+Lençóis Maranhenses;Lugar do Brasil;difícil;Sou cheio de areia branca.;Fico no Nordeste.;Na época de chuva ganho lagoas azuis e verdes.;Pareço um deserto, mas chove muito aqui.;Meu nome lembra roupa de cama.
+Fernando de Noronha;Lugar do Brasil;médio;Sou um arquipélago.;Fico no meio do oceano Atlântico.;Pertenço a Pernambuco.;Golfinhos e tartarugas são meus vizinhos.;Para me visitar, paga-se uma taxa de preservação.
+Brasília;Lugar do Brasil;fácil;Sou jovem: nasci em 1960.;Fui planejada do zero.;Vista de cima, pareço um avião.;Fico no Centro-Oeste.;Sou a capital do Brasil.
+Maracanã;Lugar do Brasil;fácil;Sou enorme e quase redondo.;Fui construído para uma Copa do Mundo.;Já recebi cerca de duzentas mil pessoas de uma vez.;Fico no Rio de Janeiro.;Sou um dos estádios mais famosos do mundo.
+Cataratas do Iguaçu;Lugar do Brasil;médio;Faço muito barulho.;Fico na fronteira com a Argentina.;Tenho quase trezentas quedas.;Sempre há arco-íris por perto.;Sou um conjunto de cachoeiras no Paraná.
+Pelourinho;Lugar do Brasil;difícil;Sou colorido e histórico.;Tenho ruas de pedra e ladeiras.;Sou patrimônio da humanidade.;O som dos tambores ecoa por mim.;Sou o centro histórico de Salvador.
+Pantanal;Lugar do Brasil;médio;Sou uma das maiores áreas alagadas do mundo.;Fico no Centro-Oeste.;Metade do ano fico cheio de água.;Onças, jacarés e tuiuiús vivem aqui.;Fico em Mato Grosso e Mato Grosso do Sul.
+Ouro Preto;Lugar do Brasil;difícil;Sou uma cidade antiga e cheia de igrejas.;Fico nas montanhas.;Fui muito rica no século dezoito.;O Aleijadinho deixou obras aqui.;Já fui capital de Minas Gerais.
+Avenida Paulista;Lugar do Brasil;médio;Sou cheia de prédios.;Fico numa cidade enorme.;Aos domingos viro área de lazer.;Tenho um museu apoiado em pilares vermelhos.;Sou o endereço mais famoso de São Paulo.
+Marco Zero do Recife;Lugar do Brasil;difícil;Sou um ponto de partida.;Fico numa ilha, perto do mar.;Estou cercado de prédios antigos e coloridos.;No carnaval viro palco de frevo e maracatu.;Fico no centro histórico da capital pernambucana.
+Bombeiro;Profissão;fácil;Trabalho em turnos longos.;Uso uniforme e capacete.;Às vezes resgato gatos de árvores.;Ando num caminhão vermelho com escada.;Apago incêndios.
+Dentista;Profissão;fácil;Trabalho de luvas e máscara.;Meus pacientes ficam deitados numa cadeira.;Uso um aparelho com um barulhinho temido.;Recomendo fio dental.;Cuido dos dentes.
+Astronauta;Profissão;fácil;Passo anos estudando e treinando.;Uso uma roupa especial e pesada.;No meu trabalho, as coisas flutuam.;Já vi a Terra de longe.;Viajo ao espaço.
+Carteiro;Profissão;fácil;Ando muito todos os dias.;Conheço o endereço de muita gente.;Dizem que os cachorros não gostam de mim.;Levo cartas e encomendas.;Trabalho nos Correios.
+Juiz;Profissão;médio;Estudei Direito.;Trabalho num tribunal.;Ouço os dois lados antes de decidir.;Uso uma toga preta.;Dou a sentença.
+Piloto de avião;Profissão;médio;Uso uniforme e quepe.;Trabalho sentado, mas viajo muito.;Converso com a torre de controle.;Aviso a tripulação antes da decolagem.;Comando aviões.
+Arqueólogo;Profissão;difícil;Trabalho muitas vezes ao ar livre.;Uso pincéis delicados.;Cavo com muito cuidado.;Estudo povos antigos pelo que deixaram.;Procuro objetos enterrados de outras épocas.
+Garçom;Profissão;fácil;Trabalho em pé o tempo todo.;Anoto pedidos.;Equilibro bandejas.;Muita gente me dá gorjeta.;Sirvo as mesas nos restaurantes.
+Mágico;Profissão;médio;Trabalho na frente de uma plateia.;Às vezes uso cartola.;Nunca conto os meus segredos.;Faço coisas sumirem.;Tiro coelhos da cartola.
+Meteorologista;Profissão;difícil;Trabalho olhando para o céu e para mapas.;Uso satélites e radares.;Apareço muito na TV.;Quando erro, as pessoas reclamam.;Faço a previsão do tempo.
+Salva-vidas;Profissão;médio;Trabalho ao sol.;Fico numa cadeira alta.;Nado muito bem.;Tenho um apito.;Protejo quem entra na água.
+Sapateiro;Profissão;difícil;Trabalho com as mãos.;Uso cola, linha e martelo.;Meu ofício é muito antigo.;Coloco solas novas.;Conserto sapatos.
+Saci-Pererê;Personagem;fácil;Sou do folclore brasileiro.;Adoro fazer travessuras.;Viajo dentro de redemoinhos.;Uso um gorro vermelho.;Tenho uma perna só.
+Papai Noel;Personagem;fácil;Sou velhinho e bondoso.;Moro num lugar muito frio.;Tenho ajudantes pequenininhos.;Viajo num trenó puxado por renas.;Entrego presentes no Natal.
+Cuca;Personagem;difícil;Sou do folclore brasileiro.;Assusto crianças que não querem dormir.;Faço poções.;Tenho cabeça de jacaré.;Sou uma bruxa famosa nas histórias do Sítio.
+Pinóquio;Personagem;fácil;Fui feito por um carpinteiro.;Queria muito ser um menino de verdade.;Um grilo é meu conselheiro.;Sou de madeira.;Meu nariz cresce quando minto.
+Chapeuzinho Vermelho;Personagem;fácil;Sou uma menina de conto de fadas.;Levo uma cesta de doces.;Atravesso a floresta.;Encontro um lobo no caminho.;Vou visitar a minha avó.
+Curupira;Personagem;difícil;Sou do folclore brasileiro.;Protejo as florestas e os animais.;Engano os caçadores.;Tenho cabelo vermelho como fogo.;Meus pés são virados para trás.
+Iara;Personagem;difícil;Sou do folclore brasileiro.;Vivo nos rios da Amazônia.;Tenho uma voz encantadora.;Atraio pescadores para o fundo das águas.;Sou metade mulher e metade peixe.
+Bela Adormecida;Personagem;médio;Sou uma princesa de conto de fadas.;Fui amaldiçoada no meu batizado.;Uma roca de fiar mudou a minha vida.;Dormi por muitos anos.;Só um beijo de amor me despertou.
+Mula sem cabeça;Personagem;médio;Sou do folclore brasileiro.;Corro pelos campos em noites de quinta para sexta.;Solto fogo pelo pescoço.;Sou um animal amaldiçoado.;Como o nome diz, me falta uma parte.
+Robin Hood;Personagem;médio;Sou um herói antigo da Inglaterra.;Vivo numa floresta.;Sou muito bom com arco e flecha.;Tenho um bando de amigos fiéis.;Roubo dos ricos para dar aos pobres.
+Branca de Neve;Personagem;fácil;Sou uma princesa.;Minha madrasta tem um espelho mágico.;Fugi para a floresta.;Moro com sete pequenos amigos.;Mordi uma maçã envenenada.
+Peter Pan;Personagem;médio;Moro num lugar mágico.;Tenho uma fadinha como amiga.;Meu inimigo é um capitão com gancho.;Sei voar.;Nunca quero crescer.
+Pelé;Pessoa famosa;fácil;Nasci em Minas Gerais.;Comecei a trabalhar ainda menino.;Sou conhecido no mundo inteiro por um apelido.;Ganhei três Copas do Mundo.;Fui chamado de Rei do Futebol.
+Santos Dumont;Pessoa famosa;médio;Nasci em Minas Gerais, no século dezenove.;Morei muitos anos em Paris.;Ajudei a popularizar o relógio de pulso.;Voei num balão dirigível.;Sou chamado de pai da aviação.
+Ayrton Senna;Pessoa famosa;fácil;Nasci em São Paulo.;Gostava de correr desde pequeno.;Era quase imbatível na chuva.;Fui três vezes campeão mundial.;Pilotei na Fórmula 1 levando a bandeira do Brasil.
+Tiradentes;Pessoa famosa;médio;Vivi em Minas Gerais no século dezoito.;Fui alferes, uma patente militar.;Também arrancava dentes.;Participei da Inconfidência Mineira.;Sou lembrado com um feriado em abril.
+Albert Einstein;Pessoa famosa;médio;Nasci na Alemanha.;Gostava de tocar violino.;Ganhei um prêmio Nobel.;Uma foto minha mostrando a língua ficou famosa.;Criei a teoria da relatividade.
+Leonardo da Vinci;Pessoa famosa;difícil;Nasci na Itália há mais de quinhentos anos.;Escrevia de trás para a frente.;Desenhei máquinas voadoras.;Fui pintor, inventor e cientista.;Pintei a Mona Lisa.
+Princesa Isabel;Pessoa famosa;difícil;Nasci no Rio de Janeiro.;Fui filha de um imperador.;Governei o Brasil algumas vezes no lugar do meu pai.;Assinei uma lei em maio de 1888.;A Lei Áurea leva a minha assinatura.
+Luiz Gonzaga;Pessoa famosa;médio;Nasci em Pernambuco.;Toquei para o Brasil inteiro.;Usava chapéu de couro.;Levei o baião para todo o país.;Sou conhecido como o Rei do Baião.
+Marta;Pessoa famosa;médio;Nasci em Alagoas.;Comecei jogando bola com os meninos.;Fui eleita a melhor do mundo seis vezes.;Sou uma das maiores artilheiras das Copas.;Sou a rainha do futebol feminino.
+Charles Chaplin;Pessoa famosa;difícil;Nasci em Londres.;Trabalhei muito no cinema mudo.;Fazia rir sem dizer uma palavra.;Usava bengala, chapéu-coco e bigodinho.;Meu personagem mais famoso é o Vagabundo.
+Oscar Niemeyer;Pessoa famosa;difícil;Nasci no Rio de Janeiro.;Vivi mais de cem anos.;Adorava as curvas.;Trabalhava com concreto.;Projetei os prédios de Brasília.
+Neil Armstrong;Pessoa famosa;médio;Nasci nos Estados Unidos.;Fui piloto e engenheiro.;Fiz uma viagem muito, muito longa em 1969.;Falei sobre um pequeno passo.;Fui o primeiro homem a pisar na Lua.
+Dom Pedro I;Pessoa famosa;médio;Nasci em Portugal.;Vim para o Brasil ainda criança, com a família real.;Fui imperador.;Dizem que gritei às margens de um riacho.;Proclamei a Independência do Brasil.
